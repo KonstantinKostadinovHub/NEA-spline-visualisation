@@ -64,7 +64,7 @@ You don't need to install anything else. SFML 2.5.1 headers, libraries and DLLs 
 
 1. Clone the repository:
    ```sh
-   git clone <repo-url>
+   git clone https://github.com/KonstantinKostadinovHub/NEA-spline-visualisation
    ```
 2. Open `NEA.sln` in Visual Studio.
 3. Select the **x64** platform and either **Debug** or **Release**.
